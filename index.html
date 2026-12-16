@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta
+    name="description"
+    content="Discover handpicked restaurants across Morocco and reserve your table with FoodSpot."
+  >
+  <title>FoodSpot — Discover Your Next Favorite Restaurant</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  >
+ <link rel="stylesheet" href="style.css"> 
+</head>
+
+<body class="home-body">
+  <svg class="icon-library" aria-hidden="true">
+    <defs>
+      <symbol id="icon-search" viewBox="0 0 24 24">
+        <circle cx="11" cy="11" r="7"></circle>
+        <path d="m20 20-4-4"></path>
+      </symbol>
+
+      <symbol id="icon-pin" viewBox="0 0 24 24">
+        <path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"></path>
+        <circle cx="12" cy="10" r="2.5"></circle>
+      </symbol>
+
+      <symbol id="icon-star" viewBox="0 0 24 24">
+        <path d="m12 2.5 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-2.9-5.6 2.9 1.1-6.2L3 9.1l6.2-.9L12 2.5Z"></path>
+      </symbol>
+
+      <symbol id="icon-arrow" viewBox="0 0 24 24">
+        <path d="M5 12h14"></path>
+        <path d="m14 7 5 5-5 5"></path>
+      </symbol>
+
+      <symbol id="icon-clock" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9"></circle>
+        <path d="M12 7v5l3 2"></path>
+      </symbol>
+
+      <symbol id="icon-users" viewBox="0 0 24 24">
+        <path d="M16 20v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+        <circle cx="9" cy="7" r="4"></circle>
+        <path d="M22 20v-2a4 4 0 0 0-3-3.9"></path>
+        <path d="M16 3.1a4 4 0 0 1 0 7.8"></path>
+      </symbol>
+
+      <symbol id="icon-menu" viewBox="0 0 24 24">
+        <path d="M4 7h16"></path>
+        <path d="M4 12h16"></path>
+        <path d="M4 17h16"></path>
+      </symbol>
+
+      <symbol id="icon-close" viewBox="0 0 24 24">
+        <path d="m6 6 12 12"></path>
+        <path d="M18 6 6 18"></path>
+      </symbol>
+
+      <symbol id="icon-check" viewBox="0 0 24 24">
+        <path d="m5 12 4 4L19 6"></path>
+      </symbol>
+
+      <symbol id="icon-instagram" viewBox="0 0 24 24">
+        <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+        <circle cx="12" cy="12" r="4"></circle>
+        <path d="M17.5 6.5h.01"></path>
+      </symbol>
+    </defs>
+  </svg>
+
+  <div class="app">
+    <header class="site-header" id="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="index.html" aria-label="FoodSpot home">
+          <span class="logo-mark" aria-hidden="true">
+            <span></span>
+          </span>
+          <span class="logo-word">
+            Food<span>Spot</span>
+          </span>
+        </a>
+
+        <nav class="nav" id="main-navigation" aria-label="Main navigation">
+          <a class="nav-link active" href="index.html" aria-current="page">Home</a>
+          <a class="nav-link" href="restaurants.html">Restaurant</a>
+          <a class="nav-link" href="#about">About</a>
+          <a class="nav-link" href="#contact">Contact</a>
+          <a class="btn btn-primary nav-cta" href="reservation.html">Book a table</a>
+        </nav>
+        <a class="btn btn-primary desktop-book" href="reservation.html">Book a table</a>
+
+        <button
+          class="menu-button"
+          id="menu-button"
+          type="button"
+          aria-label="Open navigation"
+          aria-controls="main-navigation"
+          aria-expanded="false"
+        >
+          <svg class="icon menu-open-icon" aria-hidden="true">
+            <use href="#icon-menu"></use>
+          </svg>
+
+          <svg class="icon menu-close-icon" aria-hidden="true">
+            <use href="#icon-close"></use>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero container" aria-labelledby="home-heading">
+        <div class="hero-content">
+          <span class="eyebrow">CURATED DINING, MADE SIMPLE</span>
+
+          <h1 id="home-heading">Discover your next <em>favorite</em> restaurant</h1>
+
+          <p>From neighborhood gems to celebrated tables, find memorable foodand book your perfect spot.</p>
+
+          <form
+            class="hero-search"
+            id="hero-search-form"
+            action="restaurants.html"
+            method="get"
+            role="search"
+          >
+            <svg class="icon" aria-hidden="true">
+              <use href="#icon-search"></use>
+            </svg>
+
+            <label class="sr-only" for="hero-search-input">
+              Search for a restaurant or cuisine
+            </label>
+
+            <input
+              id="hero-search-input"
+              name="search"
+              type="search"
+              placeholder="Search for a restaurant or cuisine..."
+              autocomplete="off"
+            >
+
+            <button class="btn btn-primary" type="submit">
+              Search
+            </button>
+          </form>
+
+          <div class="hero-note">
+            <span class="avatar-stack" aria-hidden="true">
+              <i></i>
+              <i></i>
+              <i></i>
+            </span>
+
+            <span>
+              <strong>12,000+</strong> happy diners this month
+            </span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-image-shell">
+            <img
+              src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1400&q=85"
+              alt="Beautifully plated fine dining dish"
+            >
+          </div>
+
+          <div class="floating-card">
+            <span class="floating-icon">
+              <svg class="icon filled-star" aria-hidden="true">
+                <use href="#icon-star"></use>
+              </svg>
+            </span>
+
+            <span>
+              <strong>4.9 average rating</strong>
+              <small>From verified diners</small>
+            </span>
+          </div>
+
+          <span class="hero-scribble" aria-hidden="true">
+            taste<br>
+            something<br>
+            special
+          </span>
+        </div>
+      </section>
+
+      <section
+        class="section container cuisine-section"
+        aria-labelledby="cuisine-heading"
+      >
+        <div class="section-heading centered">
+          <span class="eyebrow">EXPLORE BY TASTE</span>
+          <h2 id="cuisine-heading">What are you craving?</h2>
+        </div>
+
+        <div class="cuisine-grid">
+          <a
+            class="cuisine-card"
+            href="restaurants.html?cuisine=Italian"
+            aria-label="Explore Italian restaurants"
+          >
+            <span class="cuisine-icon" aria-hidden="true">🍝</span>
+            <strong class="cuisine-name">Italian</strong>
+            <small class="cuisine-count">1 place</small>
+          </a>
+
+          <a
+            class="cuisine-card"
+            href="restaurants.html?cuisine=Moroccan"
+            aria-label="Explore Moroccan restaurants"
+          >
+            <span class="cuisine-icon cuisine-icon-symbol" aria-hidden="true">✦</span>
+            <strong class="cuisine-name">Moroccan</strong>
+            <small class="cuisine-count">1 place</small>
+          </a>
+
+          <a
+            class="cuisine-card"
+            href="restaurants.html?cuisine=Asian"
+            aria-label="Explore Asian restaurants"
+          >
+            <span class="cuisine-icon" aria-hidden="true">🥢</span>
+            <strong class="cuisine-name">Asian</strong>
+            <small class="cuisine-count">1 place</small>
+          </a>
+
+          <a
+            class="cuisine-card"
+            href="restaurants.html?cuisine=Fast%20Food"
+            aria-label="Explore Fast Food restaurants"
+          >
+            <span class="cuisine-icon" aria-hidden="true">🍔</span>
+            <strong class="cuisine-name">Fast Food</strong>
+            <small class="cuisine-count">1 place</small>
+          </a>
+
+          <a
+            class="cuisine-card"
+            href="restaurants.html?cuisine=Vegetarian"
+            aria-label="Explore Vegetarian restaurants"
+          >
+            <span class="cuisine-icon" aria-hidden="true">🌿</span>
+            <strong class="cuisine-name">Vegetarian</strong>
+            <small class="cuisine-count">1 place</small>
+          </a>
+
+          <a
+            class="cuisine-card"
+            href="restaurants.html?cuisine=Seafood"
+            aria-label="Explore Seafood restaurants"
+          >
+            <span class="cuisine-icon cuisine-icon-symbol" aria-hidden="true">◌</span>
+            <strong class="cuisine-name">Seafood</strong>
+            <small class="cuisine-count">1 place</small>
+          </a>
+        </div>
+      </section>
+
+      <section class="popular-section" aria-labelledby="popular-heading">
+        <div class="container">
+          <div class="section-heading heading-row">
+            <div>
+              <span class="eyebrow">DINERS’ FAVORITES</span>
+              <h2 id="popular-heading">Popular restaurants</h2>
+            </div>
+
+            <a class="btn btn-text" href="restaurants.html">
+              <span>Explore all</span>
+              <svg class="icon" aria-hidden="true">
+                <use href="#icon-arrow"></use>
+              </svg>
+            </a>
+          </div>
+
+          <div class="restaurant-grid" id="popular-restaurants">
+            <article class="restaurant-card" data-restaurant-id="1">
+              <div class="card-image-wrap">
+                <img
+                  class="card-image"
+                  src="https://images.unsplash.com/photo-1516100882582-96c3a05fe590?auto=format&fit=crop&w=1000&q=85"
+                  alt="Luna Rossa dining"
+                >
+
+                <span class="rating-badge">
+                  <svg class="icon filled-star" aria-hidden="true">
+                    <use href="#icon-star"></use>
+                  </svg>
+                  <span class="card-rating">4.9</span>
+                </span>
+              </div>
+
+              <div class="card-body">
+                <div class="card-heading">
+                  <h3 class="card-name">Luna Rossa</h3>
+                  <span class="card-cuisine">Italian</span>
+                </div>
+
+                <p class="location">
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#icon-pin"></use>
+                  </svg>
+                  <span class="card-location">
+                    Quartier Gauthier, Casablanca
+                  </span>
+                </p>
+
+                <a
+                  class="btn btn-secondary view-details-button"
+                  href="restaurant-details.html?id=1"
+                >
+                  View details
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#icon-arrow"></use>
+                  </svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="restaurant-card" data-restaurant-id="2">
+              <div class="card-image-wrap">
+                <img
+                  class="card-image"
+                  src="https://images.unsplash.com/photo-1532117472055-4d0734b51f31?auto=format&fit=crop&w=1000&q=85"
+                  alt="Dar Zellij dining"
+                >
+
+                <span class="rating-badge">
+                  <svg class="icon filled-star" aria-hidden="true">
+                    <use href="#icon-star"></use>
+                  </svg>
+                  <span class="card-rating">4.8</span>
+                </span>
+              </div>
+
+              <div class="card-body">
+                <div class="card-heading">
+                  <h3 class="card-name">Dar Zellij</h3>
+                  <span class="card-cuisine">Moroccan</span>
+                </div>
+
+                <p class="location">
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#icon-pin"></use>
+                  </svg>
+                  <span class="card-location">Médina, Marrakech</span>
+                </p>
+
+                <a
+                  class="btn btn-secondary view-details-button"
+                  href="restaurant-details.html?id=2"
+                >
+                  View details
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#icon-arrow"></use>
+                  </svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="restaurant-card" data-restaurant-id="3">
+              <div class="card-image-wrap">
+                <img
+                  class="card-image"
+                  src="https://images.unsplash.com/photo-1595579547936-c3a0e6c171fc?auto=format&fit=crop&w=1000&q=85"
+                  alt="Mizu dining"
+                >
+
+                <span class="rating-badge">
+                  <svg class="icon filled-star" aria-hidden="true">
+                    <use href="#icon-star"></use>
+                  </svg>
+                  <span class="card-rating">4.9</span>
+                </span>
+              </div>
+
+              <div class="card-body">
+                <div class="card-heading">
+                  <h3 class="card-name">Mizu</h3>
+                  <span class="card-cuisine">Asian</span>
+                </div>
+
+                <p class="location">
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#icon-pin"></use>
+                  </svg>
+                  <span class="card-location">Agdal, Rabat</span>
+                </p>
+
+                <a
+                  class="btn btn-secondary view-details-button"
+                  href="restaurant-details.html?id=3"
+                >
+                  View details
+                  <svg class="icon" aria-hidden="true">
+                    <use href="#icon-arrow"></use>
+                  </svg>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="about container" id="about" aria-labelledby="about-heading">
+        <div class="about-image">
+          <img src="https://images.unsplash.com/photo-1602232037779-30b01ac3c457?auto=format&fit=crop&w=1400&q=85" alt="Warm and inviting restaurant interior">
+        </div>
+
+        <div class="about-copy">
+          <span class="eyebrow">THE FOODSPOT PROMISE</span>
+
+          <h2 id="about-heading">Good food brings people together</h2>
+
+          <p>We visit, vet, and curate every restaurant in our collection, so you can spend less time searching and more time sharing a great meal.</p>
+
+          <div class="stats">
+            <span>
+              <strong>450+</strong>
+              <small>handpicked places</small>
+            </span>
+
+            <span>
+              <strong>32</strong>
+              <small>neighborhoods</small>
+            </span>
+
+            <span>
+              <strong>4.8</strong>
+              <small>average rating</small>
+            </span>
+          </div>
+
+          <a class="btn btn-primary" href="restaurants.html">
+            Find a restaurant
+            <svg class="icon" aria-hidden="true">
+              <use href="#icon-arrow"></use>
+            </svg>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contact">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a class="logo footer-logo" href="index.html" aria-label="FoodSpot home">
+            <span class="logo-mark" aria-hidden="true">
+              <span></span>
+            </span>
+            <span class="logo-word">
+              Food<span>Spot</span>
+            </span>
+          </a>
+          <p class="footer-intro">
+            Your table to the city’s best flavors. Discover places worth
+            gathering around.
+          </p>
+          <div class="socials" aria-label="Social media">
+            <button type="button" aria-label="Instagram">
+              <svg class="icon" aria-hidden="true">
+                <use href="#icon-instagram"></use>
+              </svg>
+            </button>
+            <button type="button" aria-label="Facebook">f</button>
+            <button type="button" aria-label="X">𝕏</button>
+          </div>
+        </div>
+        <nav class="footer-column" aria-label="Footer navigation">
+          <h3>Explore</h3>
+          <a href="index.html">Home</a>
+          <a href="restaurants.html">Restaurants</a>
+          <a href="reservation.html">Reservations</a>
+        </nav>
+        <nav class="footer-column" aria-label="Company navigation">
+          <h3>Company</h3>
+          <a href="#about">About us</a>
+          <button type="button">Careers</button>
+          <button type="button">Privacy</button>
+        </nav>
+        <address class="footer-column footer-contact">
+          <h3>Get in touch</h3>
+          <p>hello@foodspot.com</p>
+          <p>+212 5 24 43 21 98</p>
+          <p>18 Rue Moulay Ali, Guéliz, Marrakech</p>
+        </address>
+      </div>
+      <div class="container footer-bottom">
+        © 2026 FoodSpot. Made for people who love good food.
+      </div>
+    </footer>
+  </div>
+  <script src="script.js" defer></script>
+</body>
+</html>
+
+
